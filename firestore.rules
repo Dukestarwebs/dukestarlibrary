@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Every read/write in this app goes through Next.js API routes using the
+    // Firebase Admin SDK (which bypasses these rules). The client SDK is only
+    // ever used for Firebase Auth, never direct Firestore access - so we deny
+    // everything here as defense in depth.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

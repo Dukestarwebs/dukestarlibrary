@@ -1,0 +1,42 @@
+{
+  "name": "dukestar-library",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "tsx scripts/seed.ts",
+    "register-julypay-webhook": "tsx scripts/register-julypay-webhook.ts"
+  },
+  "dependencies": {
+    "next": "14.2.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "firebase": "^10.14.1",
+    "firebase-admin": "^12.7.0",
+    "@vercel/blob": "^0.27.0",
+    "@aws-sdk/client-s3": "^3.687.0",
+    "@aws-sdk/s3-request-presigner": "^3.687.0",
+    "framer-motion": "^11.11.17",
+    "zustand": "^5.0.1",
+    "nanoid": "^5.0.9",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.456.0",
+    "recharts": "^2.13.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^20.17.6",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.14",
+    "postcss": "^8.4.47",
+    "autoprefixer": "^10.4.20",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
